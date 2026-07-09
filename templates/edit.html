@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Editar Agendamento</title>
+</head>
+<body>
+    <h1>Editar Agendamento</h1>
+    <form method="post">
+        Nome do Cliente: <input type="text" name="client_name" value="{{ appointment.client_name }}" required><br>
+        Data: <input type="date" name="date" value="{{ appointment.date }}" required><br>
+        Hora: <input type="time" name="time" value="{{ appointment.time }}" required><br>
+        <button type="submit">Salvar Alterações</button>
+    </form>
+</body>
+</html>

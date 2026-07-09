@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Agenda - Barbearia</title>
+</head>
+<body>
+    <h1>Agendamentos</h1>
+    <a href="/add">Novo Agendamento</a>
+    <ul>
+        {% for ap in appointments %}
+            <li>{{ ap.client_name }} - {{ ap.date }} às {{ ap.time }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
+<ul>
+    {% for ap in appointments %}
+        <li>
+            {{ ap.client_name }} - {{ ap.date }} às {{ ap.time }}
+            <a href="/edit/{{  ap.id }}">Editar</a
+            <form action="/delete/{{ ap.id }}" method="post" style="display:inline;">
+                <button type="submit">Deletar</button>
+            </form>
+        </li>
+    {% endfor %}
+</ul>
